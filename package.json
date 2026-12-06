@@ -1,0 +1,51 @@
+{
+  "name": "pic-converter",
+  "version": "1.0.0",
+  "description": "Privacy-first browser image conversion and pixel verification",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run tests/unit",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test:e2e": "playwright test",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "prebuild": "node scripts/stamp-release.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@jsquash/avif": "^2.1.1",
+    "@jsquash/jpeg": "^1.6.0",
+    "@jsquash/oxipng": "^2.3.0",
+    "@jsquash/webp": "^1.5.0",
+    "exifr": "^7.1.3",
+    "heic-to": "^1.6.7",
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.88.0",
+    "next": "^15.5.29",
+    "next-themes": "^0.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-dropzone": "^20.2.1",
+    "utif": "^3.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "overrides": {
+    "postcss": "8.5.23"
+  }
+}
